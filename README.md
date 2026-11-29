@@ -22,7 +22,7 @@
 
 # 👨‍💼 About Me
 
-🎯 Enterprise-oriented Full Stack Engineer transitioning from about **10 years in corporate finance & regulation**
+🎯 Enterprise-oriented Software Engineer transitioning from about **10 years in corporate finance & regulation**
 
 🏢 **EY (1.5 years)** – Financial Audit  
 🏛 **SBS Peru (8 years)** – Insurance Investment Supervision  
@@ -61,7 +61,6 @@ I combine **enterprise discipline, business understanding, and cloud-first engin
   <img src="https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
