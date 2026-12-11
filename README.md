@@ -1,101 +1,93 @@
-<h1 align="center">Hi 👋 I'm Marco Antonio</h1>
+<h1 align="center">Hi, I'm Marco Soria 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=0078D4&center=true&vCenter=true&width=700&lines=Enterprise+Full+Stack+Engineer;NET+%2B+Angular+%2B+Azure+Specialist;Cloud+%26+Architecture+Focused;Remote+Contractor+Ready" />
+  <b>Software Engineer · .NET · Angular · Azure</b><br/>
+  I build compliance-focused software for fintech, wealthtech and regtech.<br/>
+  Background: ~10 years in audit and financial regulation (EY · SBS Peru).
 </p>
 
 <p align="center">
-    <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250"/>
-</p>
-
-<p align="center">
-  <a href="http://bit.ly/MSdevportfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-  </a>
-  <a href="mailto:marco.soriaa7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Huancayo%2C%20Peru-success?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+  <a href="https://marcosoria.dev"><img src="https://img.shields.io/badge/Portfolio-marcosoria.dev-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/marcosoria-dev/"><img src="https://img.shields.io/badge/LinkedIn-marcosoria--dev-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:contact@marcosoria.dev"><img src="https://img.shields.io/badge/Email-contact%40marcosoria.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-# 👨‍💼 About Me
+## 👨‍💼 About me
 
-🎯 Enterprise-oriented Software Engineer transitioning from about **10 years in corporate finance & regulation**
-
-🏢 **EY (1.5 years)** – Financial Audit  
-🏛 **SBS Peru (8 years)** – Insurance Investment Supervision  
-
-🚀 My Stack: **.NET + Angular + Azure** 
-
-💼 Strong background in **Business, Compliance & Regulatory Environments**  
-🧠 Domain-driven mindset (DDD influenced)  
-☁️ Focused on scalable Microsoft-based cloud systems  
-🎓 Computer Science student (US-based university)  
-🏆 **AZ-900 Certified** | Preparing AI-200  
-🌎 Targeting remote contractor roles (USA / Canada)  
-🇺🇸 Advanced English proficiency – **TOEFL iBT 109/120 (2021)**  
-
-I combine **enterprise discipline, business understanding, and cloud-first engineering** to build production-grade systems.
+- 🏛️ **8 years as an investments supervisor at SBS**, Peru's banking, insurance and pension regulator: investment-limit compliance, risk management and regulatory reporting.
+- 🧾 **Audit at EY** before that: audit reports, process documentation and improvement.
+- 💻 Today I turn that domain into software: explicit, versioned rules; results you can trace back to the rule that produced them; AI that explains but never decides.
+- 🎓 B.S. in Computer Science (Continental Florida University, expected Apr 2027) · MBA (CENTRUM PUCP) · Bachelor's in Accounting (Universidad de Lima).
+- 🏆 Microsoft Certified: Azure Fundamentals (AZ-900) · TOEFL iBT 109/120.
+- 🌎 Based in Peru (UTC−05:00), overlapping with US Eastern/Central hours. **Open to remote contractor or full-time roles in the US, Canada and Europe.**
 
 ---
 
-# 🏗️ Core Stack
+## 🚀 Featured projects
+
+### [FinGuard](https://github.com/marco-soria/finguard) · [Live demo](https://finguard.marcosoria.dev) · [Case study](https://marcosoria.dev/projects/finguard)
+
+Checks regulated investment portfolios against versioned maximum-allocation limits, flags each asset class as **compliant / warning / breached**, and proposes a deterministic rebalancing with a guarded AI explanation.
+
+`.NET 10` `Modular monolith` `Vertical slices` `Wolverine + outbox` `EF Core + Dapper` `Angular` `PostgreSQL` `.NET Aspire` `Microsoft Agent Framework` `Azure` `GitHub Actions`
+
+### [VestAlign](https://github.com/marco-soria/vestalign) · [Live demo](https://vestalign.marcosoria.dev) · [Case study](https://marcosoria.dev/projects/vestalign)
+
+Computes a deterministic risk profile from a fixed questionnaire and matches it to a curated set of Vanguard funds and ETFs, citing the fund prospectuses behind each recommendation.
+
+`.NET 10` `Clean Architecture` `Angular` `PostgreSQL + pgvector` `Entra External ID` `Testcontainers` `Playwright` `Docker` `Traefik`
+
+> Both apps ship with unit, integration and architecture tests, CI on every pull request, build-once images deployed by GitHub Actions, and ADRs for every key decision.
+
+---
+
+## 🏗️ Core stack
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
   <img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge"/>
 </p>
 
----
-
-# ☁️ Cloud & DevOps
+## ☁️ Cloud, DevOps & testing
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET%20Aspire-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Testcontainers-291A3F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge"/>
 </p>
 
----
+## 🧠 Architecture & practices
 
-# 🧠 Architecture & Engineering Practices
+DDD · Clean Architecture · Modular Monolith · Vertical Slice Architecture · REST · ADRs · OAuth 2.0 / OpenID Connect (Microsoft Entra External ID) · rate limiting · CSP
 
-- Clean Architecture  
-- Layered Architecture  
-- Monolith & Modular Monolith  
-- Vertical Slice Architecture  
-- Domain-Driven Design (DDD mindset)  
-- RESTful APIs  
-- Entity Framework Core  
-- Authentication & Authorization (JWT / Azure Entra)  
-- SOLID Principles  
-- Design Patterns  
-- Unit & Integration Testing  
-
----
-
-# 💻 Additional Experience
+## 💻 Also built with
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</p>
+
+Earlier projects in these stacks (React + Django REST, Next.js + PostgreSQL, MERN) are in my repositories.
+
+---
+
+<p align="center">
+  📫 <a href="mailto:contact@marcosoria.dev">contact@marcosoria.dev</a> · 🌐 <a href="https://marcosoria.dev">marcosoria.dev</a>
 </p>
