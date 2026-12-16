@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Marco Soria 👋</h1>
 
 <p align="center">
-  <b>Software Engineer · .NET · Angular · React.js · Azure</b><br/>
+  <b>Software Engineer · .NET · Angular · React · Azure</b><br/>
   I build compliance-focused software for fintech, wealthtech and regtech.<br/>
   Background: ~10 years in audit and financial regulation (EY · SBS Peru).
 </p>
