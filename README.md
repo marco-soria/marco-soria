@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Marco Soria 👋</h1>
 
 <p align="center">
-  <b>Software Engineer · .NET · Angular · Azure</b><br/>
+  <b>Software Engineer · .NET · Angular · React.js · Azure</b><br/>
   I build compliance-focused software for fintech, wealthtech and regtech.<br/>
   Background: ~10 years in audit and financial regulation (EY · SBS Peru).
 </p>
@@ -50,6 +50,7 @@ Computes a deterministic risk profile from a fixed questionnaire and matches it 
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge"/>
@@ -75,7 +76,6 @@ DDD · Clean Architecture · Modular Monolith · Vertical Slice Architecture · 
 ## 💻 Also built with
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
